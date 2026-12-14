@@ -1,4 +1,4 @@
-; Native desktop game. Open this file with Godot 4.7.2 or run ./run.sh.
+; Native desktop game. Open this file with Godot 4.7.2 or use bash run.sh.
 config_version=5
 
 [application]
