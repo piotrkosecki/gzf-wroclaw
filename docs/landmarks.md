@@ -71,10 +71,10 @@ GODOT=.tools/Godot.app/Contents/MacOS/Godot
 "$GODOT" --rendering-method mobile --rendering-driver metal --audio-driver Dummy --script tools/benchmark_rynek.gd
 "$GODOT" --rendering-method mobile --rendering-driver metal --audio-driver Dummy --script tools/review_landmarks.gd
 "$GODOT" --headless --fixed-fps 60 --script tools/verify_landmark_keys.gd
-./run.sh --headless --fixed-fps 120 -- --verify --verify-neighborhoods-only
-./run.sh --headless --fixed-fps 120 -- --verify --verify-city-coverage --verify-residency --verify-structures --verify-roads
-./run.sh --headless --fixed-fps 120 -- --verify --verify-fountain-only
-./run.sh --headless --fixed-fps 60 -- --verify --verify-interiors-only
+"$GODOT" --path . --headless --fixed-fps 120 -- --verify --verify-neighborhoods-only
+"$GODOT" --path . --headless --fixed-fps 120 -- --verify --verify-city-coverage --verify-residency --verify-structures --verify-roads
+"$GODOT" --path . --headless --fixed-fps 120 -- --verify --verify-fountain-only
+"$GODOT" --path . --headless --fixed-fps 60 -- --verify --verify-interiors-only
 ```
 
 Skrypt widoków zapisuje obrazy do `screenshots/check-*.png`. Po `--` można
