@@ -1,0 +1,19 @@
+{
+  "bridge_ways": 1027,
+  "embankment_ways": 2751,
+  "support_count": 1666,
+  "guard_sections": 3036,
+  "mapped_barrier_sections": {
+    "guard_rail": 472,
+    "fence": 19430,
+    "wall": 3007,
+    "retaining_wall": 1666,
+    "city_wall": 16,
+    "hedge": 4391,
+    "jersey_barrier": 31,
+    "handrail": 68
+  },
+  "bollards": 3504,
+  "gate_openings": 13794,
+  "note": "Mapped alignment. Generic structural dimensions; no surveyed terrain or exact bridge architecture."
+}
