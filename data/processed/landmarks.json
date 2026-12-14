@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Rynek",
+    "position": [
+      -7.44,
+      5,
+      33.28
+    ],
+    "lon": 17.0319,
+    "lat": 51.1097
+  },
+  {
+    "name": "Plac Solny",
+    "position": [
+      -191.27,
+      5,
+      164.37
+    ],
+    "lon": 17.0293,
+    "lat": 51.1085
+  },
+  {
+    "name": "Uniwersytet",
+    "position": [
+      152.89,
+      5,
+      -443.02
+    ],
+    "lon": 17.0341,
+    "lat": 51.114
+  },
+  {
+    "name": "Ostrów Tumski",
+    "position": [
+      1042.7,
+      5,
+      -475.92
+    ],
+    "lon": 17.0468,
+    "lat": 51.1144
+  },
+  {
+    "name": "Hala Targowa",
+    "position": [
+      577.82,
+      5,
+      -270.58
+    ],
+    "lon": 17.0402,
+    "lat": 51.1125
+  },
+  {
+    "name": "Opera Wrocławska",
+    "position": [
+      -21.61,
+      5,
+      578.26
+    ],
+    "lon": 17.0318,
+    "lat": 51.1048
+  }
+]

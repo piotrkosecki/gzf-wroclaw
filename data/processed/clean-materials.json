@@ -1,0 +1,128 @@
+[
+  {
+    "asset": "asphalt_02",
+    "map": "Diffuse",
+    "path": "assets/materials/asphalt_02_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed",
+    "source_scale": "3M x 3M",
+    "applied_repeat_metres": 3
+  },
+  {
+    "asset": "asphalt_02",
+    "map": "nor_gl",
+    "path": "assets/materials/asphalt_02_nor_gl.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "42a1c381b53204e83a982db2864479a30bc127bbdeebb1006f8ee51bff099df3",
+    "source_scale": "3M x 3M",
+    "applied_repeat_metres": 3
+  },
+  {
+    "asset": "asphalt_02",
+    "map": "Rough",
+    "path": "assets/materials/asphalt_02_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "70ba3edc65525eb4dc366cf010ca7ae0bd34e0251ff0225c2dad627a873d0712",
+    "source_scale": "3M x 3M",
+    "applied_repeat_metres": 3
+  },
+  {
+    "asset": "roof_tiles_14",
+    "map": "Diffuse",
+    "path": "assets/materials/roof_tiles_14_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_tiles_14/roof_tiles_14_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/roof_tiles_14",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "756217e3dfa9ddfd9d880a9f4938abca7fb7dfcf9b7184949894eed33868ae6f",
+    "source_scale": null,
+    "applied_repeat_metres": 1.5
+  },
+  {
+    "asset": "roof_tiles_14",
+    "map": "nor_gl",
+    "path": "assets/materials/roof_tiles_14_nor_gl.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_tiles_14/roof_tiles_14_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/roof_tiles_14",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "b0478c93821c9cf83b9c0f1ed8c2d46e335b336a2236f7c220364bf0a8bbf30d",
+    "source_scale": null,
+    "applied_repeat_metres": 1.5
+  },
+  {
+    "asset": "roof_tiles_14",
+    "map": "Rough",
+    "path": "assets/materials/roof_tiles_14_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_tiles_14/roof_tiles_14_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/roof_tiles_14",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "8691284168fa16544c3c1bd481708d41f448ae7554d58684e705e25402bb8bd1",
+    "source_scale": null,
+    "applied_repeat_metres": 1.5
+  },
+  {
+    "asset": "cobblestone_floor_08",
+    "map": "Diffuse",
+    "path": "assets/materials/cobblestone_floor_08_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/cobblestone_floor_08",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "scale_metres": 2,
+    "sha256": "ec131f7a99a1e7f9df25d4725609c55a6dad1df487630685e9a66ecbf41ec33a",
+    "applied_repeat_metres": 2
+  },
+  {
+    "asset": "cobblestone_floor_08",
+    "map": "nor_gl",
+    "path": "assets/materials/cobblestone_floor_08_nor_gl.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/cobblestone_floor_08",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "scale_metres": 2,
+    "sha256": "26bfff70b266a4e86983814c7e56a9b48daf93cd34dcdc16a5db13e4fabcfbb6",
+    "applied_repeat_metres": 2
+  },
+  {
+    "asset": "cobblestone_floor_08",
+    "map": "Rough",
+    "path": "assets/materials/cobblestone_floor_08_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/cobblestone_floor_08",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "scale_metres": 2,
+    "sha256": "f92bcaf897cd98bc3cf11e6409b3e42145e7d0f659eaaad8807dfb0c5d16afc6",
+    "applied_repeat_metres": 2
+  }
+]

@@ -1,0 +1,229 @@
+{
+  "checked": "2026-10-19",
+  "sources": [
+    "https://lokum-deweloper.pl/oferta/lokum-mosiezna/",
+    "https://rynekpierwotny.pl/oferty/lokum-deweloper/osiedle-lokum-mosiezna-wroclaw-fabryczna-gajowice-6516/",
+    "https://www.geoportal.gov.pl/pl/dane/ortofotomapa-orto/",
+    "https://www.openstreetmap.org/way/322187218",
+    "https://fotopolska.eu/81855,foto.html",
+    "https://fotopolska.eu/83301,foto.html",
+    "https://fotopolska.eu/2625859,foto.html"
+  ],
+  "note": "OSM footprints and measured OSM heights retained where present. Missing heights, facade rhythm, balconies and pitched roofs are visual approximations from estate photos, not a measured architectural survey. Vehicle entry follows OSM building_passage 322187218 through no. 11, confirmed by street/courtyard photos from 2009/2007 and user local knowledge. Portal dimensions and metal fence gap closures are authored approximations. Street photograph from 2025 reviewed; Google Street View could not be opened in this session. These photographs are reference only, not textures or packaged assets.",
+  "buildings": [
+    {
+      "id": 101124604,
+      "address": "Mosiężna 19",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101124909,
+      "address": "Mosiężna 15",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101125377,
+      "address": "Mosiężna 3",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101126826,
+      "address": "Mosiężna 27",
+      "height": 20.67,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101127247,
+      "address": "Mosiężna 5",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101129547,
+      "address": "Mosiężna 11",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101131340,
+      "address": "Mosiężna 35",
+      "height": 15.01,
+      "roof_height": 3.0,
+      "wall_levels": 4
+    },
+    {
+      "id": 101132920,
+      "address": "Mosiężna 31",
+      "height": 21.33,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101133133,
+      "address": "Mosiężna 25",
+      "height": 20.21,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101133967,
+      "address": "Mosiężna 21",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101134140,
+      "address": "Mosiężna 7",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101137965,
+      "address": "Mosiężna 17",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101139529,
+      "address": "Mosiężna 33",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101140213,
+      "address": "Mosiężna 13",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101140743,
+      "address": "Mosiężna 23",
+      "height": 22.59,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 101141932,
+      "address": "Mosiężna 1",
+      "height": 17.5,
+      "roof_height": 3.0,
+      "wall_levels": 4
+    },
+    {
+      "id": 101142300,
+      "address": "Mosiężna 9",
+      "height": 20.0,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    },
+    {
+      "id": 566996783,
+      "address": "Mosiężna 29",
+      "height": 20.91,
+      "roof_height": 3.0,
+      "wall_levels": 5
+    }
+  ],
+  "passage": {
+    "way_id": 322187218,
+    "building_id": 101129547,
+    "points": [
+      [
+        -2319.275,
+        1018.391
+      ],
+      [
+        -2319.624,
+        1032.739
+      ]
+    ],
+    "width": 6.8,
+    "clearance": 3.9,
+    "approach": [
+      [
+        -2319.141,
+        1047.153
+      ],
+      [
+        -2319.378,
+        1043.979
+      ],
+      [
+        -2319.508,
+        1038.136
+      ],
+      [
+        -2319.624,
+        1032.739
+      ],
+      [
+        -2319.275,
+        1018.391
+      ],
+      [
+        -2319.468,
+        1011.969
+      ],
+      [
+        -2319.781,
+        1005.623
+      ]
+    ]
+  },
+  "perimeter_closures": [
+    [
+      [
+        -2374.0,
+        935.9
+      ],
+      [
+        -2373.15,
+        943.6
+      ]
+    ],
+    [
+      [
+        -2295.0,
+        930.5
+      ],
+      [
+        -2294.3,
+        939.3
+      ]
+    ],
+    [
+      [
+        -2364.0,
+        844.8
+      ],
+      [
+        -2360.5,
+        844.65
+      ]
+    ],
+    [
+      [
+        -2340.3,
+        827.65
+      ],
+      [
+        -2333.5,
+        825.8
+      ]
+    ]
+  ]
+}

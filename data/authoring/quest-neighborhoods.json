@@ -1,0 +1,762 @@
+{
+  "version": 1,
+  "note": "Local visual detail. Building keys are OSM IDs. Surface values apply only to the first seven original ground zones.",
+  "zones": [
+    {
+      "id": "rynek",
+      "name": "Rynek, Świdnicka, Kiełbaśnicza i Więzienna",
+      "quests": [
+        1,
+        10
+      ],
+      "center": [
+        -45,
+        0
+      ],
+      "radius": 550,
+      "style": "historic",
+      "surface": 0,
+      "camera": [
+        -107,
+        7.2,
+        0
+      ],
+      "look": [
+        -180,
+        16,
+        -65
+      ],
+      "spawn": [
+        -107.5,
+        4.24,
+        0
+      ]
+    },
+    {
+      "id": "krupnicza",
+      "name": "Krupnicza 6–8 i sąsiednie kamienice",
+      "quests": [
+        2
+      ],
+      "center": [
+        -356.5,
+        221
+      ],
+      "radius": 135,
+      "style": "historic",
+      "surface": 0,
+      "camera": [
+        -408,
+        7.2,
+        238
+      ],
+      "look": [
+        -374,
+        12,
+        222
+      ],
+      "spawn": [
+        -401,
+        4.24,
+        225
+      ]
+    },
+    {
+      "id": "sky-tower",
+      "name": "Sky Tower i Powstańców Śląskich",
+      "quests": [
+        2
+      ],
+      "center": [
+        -900,
+        1710
+      ],
+      "radius": 240,
+      "style": "modern",
+      "surface": 1,
+      "camera": [
+        -1023,
+        8,
+        1760
+      ],
+      "look": [
+        -931,
+        94,
+        1695
+      ],
+      "spawn": [
+        -822,
+        4.24,
+        1800
+      ]
+    },
+    {
+      "id": "teki",
+      "name": "Wittigowo — T-16 i sąsiednie akademiki",
+      "quests": [
+        3
+      ],
+      "center": [
+        3704,
+        790
+      ],
+      "radius": 180,
+      "style": "modern",
+      "surface": 1,
+      "camera": [
+        3650,
+        9,
+        742
+      ],
+      "look": [
+        3704,
+        23,
+        755
+      ],
+      "spawn": [
+        3660,
+        4.24,
+        760
+      ]
+    },
+    {
+      "id": "pergola",
+      "name": "Otoczenie Fontanny Multimedialnej i Hali Stulecia",
+      "quests": [
+        4
+      ],
+      "center": [
+        3210,
+        275
+      ],
+      "radius": 300,
+      "style": "concrete",
+      "surface": 2,
+      "camera": [
+        3180,
+        7.2,
+        225
+      ],
+      "look": [
+        3265,
+        10,
+        310
+      ],
+      "spawn": [
+        3043,
+        4.24,
+        275
+      ]
+    },
+    {
+      "id": "libacja",
+      "name": "Skwer Trzebnicka / św. Wincentego",
+      "quests": [
+        11
+      ],
+      "center": [
+        -75,
+        -1360
+      ],
+      "radius": 235,
+      "style": "historic",
+      "surface": 0,
+      "camera": [
+        -110,
+        7.2,
+        -1365
+      ],
+      "look": [
+        -158,
+        15,
+        -1350
+      ],
+      "spawn": [
+        -56,
+        4.24,
+        -1340
+      ]
+    },
+    {
+      "id": "jagodno",
+      "name": "Jagodzińska 15 i bezpośrednie otoczenie",
+      "quests": [
+        12
+      ],
+      "center": [
+        1851.55,
+        5768.46
+      ],
+      "radius": 185,
+      "style": "modern",
+      "surface": 1,
+      "camera": [
+        1867,
+        7,
+        5800
+      ],
+      "look": [
+        1850,
+        10,
+        5769
+      ],
+      "spawn": [
+        1860,
+        4.24,
+        5797
+      ]
+    },
+    {
+      "id": "ostrow",
+      "name": "Ostrów Tumski i Wyspa Piasek",
+      "center": [
+        859,
+        -522
+      ],
+      "radius": 317,
+      "style": "historic",
+      "quests": [],
+      "spawn": [
+        937,
+        4.24,
+        -452
+      ],
+      "camera": [
+        937,
+        7,
+        -452
+      ],
+      "look": [
+        993,
+        37,
+        -443
+      ]
+    },
+    {
+      "id": "grunwaldzki",
+      "name": "Pasaż Grunwaldzki i Dwudziestolatka",
+      "center": [
+        1935,
+        -276
+      ],
+      "radius": 293,
+      "style": "modern",
+      "quests": [],
+      "spawn": [
+        1885,
+        4.24,
+        -160
+      ],
+      "camera": [
+        1863,
+        9,
+        -161
+      ],
+      "look": [
+        1907,
+        12,
+        -220
+      ]
+    },
+    {
+      "id": "kredka",
+      "name": "Kredka, Ołówek i akademiki przy pl. Grunwaldzkim",
+      "center": [
+        2430,
+        -425
+      ],
+      "radius": 264,
+      "style": "modern",
+      "quests": [],
+      "spawn": [
+        2586,
+        4.24,
+        -435
+      ],
+      "camera": [
+        2586,
+        8,
+        -435
+      ],
+      "look": [
+        2499,
+        39,
+        -450
+      ]
+    },
+    {
+      "id": "swiebodzki",
+      "name": "Dworzec Świebodzki",
+      "center": [
+        -874,
+        211
+      ],
+      "radius": 155,
+      "style": "historic",
+      "quests": [],
+      "spawn": [
+        -770,
+        4.24,
+        207
+      ],
+      "camera": [
+        -772,
+        9,
+        199
+      ],
+      "look": [
+        -820,
+        13,
+        208
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Centrum Koncertowe A2",
+      "center": [
+        -2118,
+        109
+      ],
+      "radius": 121,
+      "style": "brick",
+      "quests": [],
+      "spawn": [
+        -2136,
+        4.24,
+        148
+      ],
+      "camera": [
+        -2131,
+        7,
+        154
+      ],
+      "look": [
+        -2123,
+        8.5,
+        143
+      ]
+    },
+    {
+      "id": "pociag",
+      "name": "Pociąg do nieba",
+      "center": [
+        -1866,
+        -321
+      ],
+      "radius": 120,
+      "style": "modern",
+      "quests": [],
+      "spawn": [
+        -1840,
+        4.24,
+        -295
+      ],
+      "camera": [
+        -1853,
+        7,
+        -299
+      ],
+      "look": [
+        -1867,
+        14,
+        -321
+      ]
+    },
+    {
+      "id": "panorama",
+      "name": "Panorama Racławicka i Muzeum Narodowe",
+      "center": [
+        980,
+        -44
+      ],
+      "radius": 172,
+      "style": "historic",
+      "quests": [],
+      "spawn": [
+        871,
+        4.24,
+        49
+      ],
+      "camera": [
+        848,
+        8,
+        45
+      ],
+      "look": [
+        868,
+        14,
+        -4
+      ]
+    },
+    {
+      "id": "pilsudskiego",
+      "name": "Piłsudskiego i Capitol",
+      "quests": [],
+      "center": [
+        -300,
+        924
+      ],
+      "radius": 160,
+      "style": "historic",
+      "camera": [
+        -362,
+        9,
+        900
+      ],
+      "look": [
+        -230,
+        12,
+        968
+      ],
+      "spawn": [
+        -362,
+        4.24,
+        900
+      ]
+    },
+    {
+      "id": "renoma",
+      "name": "Renoma i plac Kościuszki",
+      "quests": [],
+      "center": [
+        -45,
+        715
+      ],
+      "radius": 163,
+      "style": "historic",
+      "camera": [
+        -115,
+        10,
+        644
+      ],
+      "look": [
+        -83,
+        17,
+        684
+      ],
+      "spawn": [
+        -115.5,
+        4.24,
+        699
+      ]
+    },
+    {
+      "id": "dworzec",
+      "name": "Wrocław Główny i plac Dworcowy",
+      "quests": [],
+      "center": [
+        306,
+        1183
+      ],
+      "radius": 187,
+      "style": "historic",
+      "camera": [
+        327,
+        8,
+        1180
+      ],
+      "look": [
+        308,
+        14,
+        1216
+      ],
+      "spawn": [
+        322,
+        4.24,
+        1178
+      ]
+    },
+    {
+      "id": "zoo",
+      "name": "ZOO i Afrykarium",
+      "center": [
+        2935,
+        617
+      ],
+      "radius": 403,
+      "style": "brick",
+      "quests": [],
+      "spawn": [
+        3109,
+        4.24,
+        494
+      ],
+      "camera": [
+        3109,
+        7,
+        494
+      ],
+      "look": [
+        3090,
+        9,
+        527
+      ]
+    }
+  ],
+  "overrides": {
+    "1010222883": {
+      "style": "department",
+      "color": "#c1c9c6"
+    },
+    "165880544": {
+      "style": "glass",
+      "color": "#7c9d9b"
+    },
+    "165880546": {
+      "style": "glass",
+      "color": "#7c9d9b"
+    },
+    "167670413": {
+      "style": "department",
+      "color": "#d3c9ae"
+    },
+    "101130491": {
+      "style": "dorm",
+      "color": "#d1eeee"
+    },
+    "101141734": {
+      "style": "dorm",
+      "color": "#ede6d7"
+    },
+    "101139941": {
+      "style": "dorm",
+      "color": "#e3dfce"
+    },
+    "100757430": {
+      "style": "modern",
+      "color": "#c3c7c4"
+    },
+    "101210547": {
+      "style": "historic",
+      "color": "#d6c6a9"
+    },
+    "101205249": {
+      "style": "historic",
+      "color": "#efc878"
+    },
+    "101209241": {
+      "style": "historic",
+      "color": "#d89871"
+    },
+    "101191825": {
+      "style": "historic",
+      "color": "#f0d892"
+    },
+    "101188308": {
+      "style": "historic",
+      "color": "#87adbf"
+    },
+    "101138800": {
+      "style": "historic",
+      "color": "#dd9963"
+    },
+    "101197959": {
+      "style": "historic",
+      "color": "#f5daae"
+    },
+    "101127025": {
+      "style": "historic",
+      "color": "#efcf87"
+    },
+    "101140900": {
+      "style": "historic",
+      "color": "#d78c75"
+    },
+    "101144460": {
+      "style": "historic",
+      "color": "#acba85"
+    },
+    "101131461": {
+      "style": "historic",
+      "color": "#ecc471"
+    },
+    "101127437": {
+      "style": "historic",
+      "color": "#c6886b"
+    },
+    "891846778": {
+      "style": "department",
+      "color": "#a89b8c"
+    },
+    "101131393": {
+      "style": "townhall",
+      "color": "#e4d6ad"
+    },
+    "859819576": {
+      "style": "gothic",
+      "color": "#c78663"
+    },
+    "440603987": {
+      "style": "mall",
+      "color": "#c5b7a3"
+    },
+    "101215404": {
+      "style": "slab",
+      "color": "#e9e2d1"
+    },
+    "101192301": {
+      "style": "pencil",
+      "color": "#dbe3de"
+    },
+    "101207356": {
+      "style": "pencil",
+      "color": "#dbe3de"
+    },
+    "101144158": {
+      "style": "dorm",
+      "color": "#e9edee"
+    },
+    "622428537": {
+      "style": "dorm",
+      "color": "#e0e6ea"
+    },
+    "309743962": {
+      "style": "aquarium",
+      "color": "#24282a"
+    },
+    "478906825": {
+      "style": "gateway",
+      "color": "#cfb58a"
+    },
+    "101130841": {
+      "style": "pavilion",
+      "color": "#bd794f"
+    },
+    "101134199": {
+      "style": "pavilion",
+      "color": "#bd794f"
+    },
+    "101134598": {
+      "style": "pavilion",
+      "color": "#bd794f"
+    },
+    "101141035": {
+      "style": "pavilion",
+      "color": "#bd794f"
+    },
+    "101140947": {
+      "style": "pavilion",
+      "color": "#bd794f"
+    },
+    "101133204": {
+      "style": "pavilion",
+      "color": "#bd794f"
+    },
+    "101129479": {
+      "style": "pavilion",
+      "color": "#bd794f"
+    },
+    "368460866": {
+      "style": "concrete",
+      "color": "#e6dcc9"
+    },
+    "101130468": {
+      "style": "gateway",
+      "color": "#dfc499"
+    },
+    "101133213": {
+      "style": "gateway",
+      "color": "#dfc499"
+    },
+    "101131226": {
+      "style": "terminal",
+      "color": "#d9c6a9"
+    },
+    "101133265": {
+      "style": "venue",
+      "color": "#bfb49e"
+    },
+    "101205499": {
+      "style": "university",
+      "color": "#ffdf9a"
+    },
+    "101200681": {
+      "style": "market",
+      "color": "#b9512b"
+    },
+    "1442961": {
+      "style": "museum",
+      "color": "#b36a4c"
+    },
+    "101138266": {
+      "style": "rotunda",
+      "color": "#c1b6a8"
+    },
+    "101212302": {
+      "style": "manhattan",
+      "color": "#eceae3"
+    },
+    "440403932": {
+      "style": "manhattan",
+      "color": "#eceae3"
+    },
+    "1098844114": {
+      "style": "manhattan",
+      "color": "#eceae3"
+    },
+    "1098844126": {
+      "style": "manhattan",
+      "color": "#eceae3"
+    },
+    "1098844140": {
+      "style": "manhattan",
+      "color": "#eceae3"
+    },
+    "1098844159": {
+      "style": "manhattan",
+      "color": "#eceae3"
+    },
+    "310691966": {
+      "style": "interchange",
+      "color": "#606569"
+    },
+    "310691967": {
+      "style": "interchange",
+      "color": "#606569"
+    },
+    "310691968": {
+      "style": "interchange",
+      "color": "#606569"
+    },
+    "368932800": {
+      "style": "renoma",
+      "color": "#a29178"
+    },
+    "619189200": {
+      "style": "glowny",
+      "color": "#edac56"
+    },
+    "965881347": {
+      "style": "capitol",
+      "color": "#d8c9b0"
+    },
+    "578186493": {
+      "style": "retro",
+      "color": "#a69b88"
+    },
+    "13386778": {
+      "style": "historic",
+      "color": "#f0dfc3"
+    },
+    "14086260": {
+      "style": "historic",
+      "color": "#d4c0ac"
+    },
+    "101142047": {
+      "style": "historic",
+      "color": "#e5cda8"
+    },
+    "101126766": {
+      "style": "historic",
+      "color": "#f7dec5"
+    },
+    "1023293285": {
+      "style": "modern",
+      "color": "#b07563"
+    },
+    "101134550": {
+      "style": "historic",
+      "color": "#d8c3a9"
+    }
+  }
+}
