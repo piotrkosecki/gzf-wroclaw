@@ -1,5 +1,28 @@
 # Źródła i autorzy
 
+## Licencja projektu
+
+GZF: Wrocław © 2026 Piotr Kosecki. Autorski kod gry, narzędzia, shadery,
+dokumentację techniczną oraz autorskie zasoby wchodzące w skład oprogramowania
+udostępniamy na licencji [0BSD](LICENSE). Możesz ich używać, zmieniać je
+i rozpowszechniać, także odpłatnie, bez obowiązku podawania autora kodu.
+
+Prawa do elementów innych autorów pozostają przy ich twórcach.
+
+- Baza mapy, dane pochodne OSM w `data/processed`, współrzędne i obrysy z OSM
+  w danych autorskich oraz paczka wejściowa generatora pozostają na
+  [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+  Zachowaj oznaczenie © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+  i odpowiednio udostępniaj zmienione bazy na ODbL.
+- Materiały Poly Haven, niebo i źródłowy model auta mają licencję CC0.
+  Plik `assets/fonts/LICENSE.txt` zawiera warunki dystrybucji fontów DejaVu.
+- Eksportowane gry zawierają [Godot Engine na licencji MIT](https://godotengine.org/license/).
+  Przy dystrybucji zachowaj informacje o licencji silnika i jego składnikach.
+- Poniższe informacje o fotogrametrii i archiwalnych podkładach opisują także
+  wcześniejsze eksperymenty. Surowe skany, ortofotomapa, modele detekcji i ich
+  lokalne kopie robocze nie wchodzą w skład publicznych źródeł gry.
+
+
 ## Czysty model roboczy miasta (domyślna wersja 0.5.2)
 
 Geometria ulic, obrysy budynków, woda, zieleń, bariery, ogrodzenia i granica administracyjna:
