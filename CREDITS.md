@@ -23,7 +23,7 @@ Prawa do elementów innych autorów pozostają przy ich twórcach.
   lokalne kopie robocze nie wchodzą w skład publicznych źródeł gry.
 
 
-## Czysty model roboczy miasta (domyślna wersja 0.5.2)
+## Model miasta w wersji 0.6.0
 
 Geometria ulic, obrysy budynków, woda, zieleń, bariery, ogrodzenia i granica administracyjna:
 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
@@ -71,8 +71,6 @@ są autorskim uproszczeniem, nie kopią fotografii ani dokumentacji budowlanej.
   w katalogu roboczym, nie są dołączone jako tekstury gry.
 
 Konfiguracja korekt i źródła: `data/authoring/mosiezna.json`.
-Lokalne historie dla przyszłej fabuły mają osobne źródła w
-[QUEST_PROPOSALS.md](docs/QUEST_PROPOSALS.md); questów nie zaimplementowano.
 
 ## Wrocław — zachowana fotogrametria referencyjna
 

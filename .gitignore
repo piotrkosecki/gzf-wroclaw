@@ -35,3 +35,5 @@ data/*-work/
 *.pfx
 .DS_Store
 .gzf-*/
+data/interior-validation.json
+data/clean-validation.json
