@@ -1,0 +1,8 @@
+[package]
+name = "gzf-wgsl"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+naga = { version = "=30.0.1", features = ["glsl-in","wgsl-in","spv-in","wgsl-out"] }
+[profile.dev]
+debug=0

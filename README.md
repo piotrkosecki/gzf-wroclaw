@@ -4,6 +4,12 @@
 
 **Grube Zajumanie Fury** to gra o zwiedzaniu Wrocławia pieszo i za kierownicą. Zaczynasz na Rynku. Podejdź do auta, wciśnij **E** i spróbuj dojechać na Dworzec Główny bez otwierania mapy. Potem sprawdź, dokąd prowadzą trzy wjazdy do parkingów Sky Tower.
 
+## Gałąź eksperymentalna · Integra v3
+
+[Instrukcja uruchomienia i porównanie obrazów](tools/integra/README.md) · [Kod renderera GZF](tools/integra/gzf_look.rs)
+
+Na tej gałęzi można wyrenderować Wrocław w Integrze z 16 ujęć użytych w filmie. Grywalne wydanie poniżej korzysta z Godota.
+
 ## Pobierz grę · 0.6.0
 
 <a href="https://github.com/piotrkosecki/gzf-wroclaw/releases/download/v0.6.0/GZF-Wroclaw-0.6.0-Windows.zip"><img width="32%" src="media/windows.svg" alt="Pobierz na Windows, x64, 1,56 GiB"></a> <a href="https://github.com/piotrkosecki/gzf-wroclaw/releases/download/v0.6.0/GZF-Wroclaw-0.6.0-macOS.zip"><img width="32%" src="media/macos.svg" alt="Pobierz na macOS, Apple Silicon i Intel, 1,58 GiB"></a> <a href="https://github.com/piotrkosecki/gzf-wroclaw/releases/download/v0.6.0/GZF-Wroclaw-0.6.0-Linux.zip"><img width="32%" src="media/linux.svg" alt="Pobierz na Linux, x86-64, 1,55 GiB"></a>

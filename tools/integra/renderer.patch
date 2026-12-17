@@ -1,0 +1,97 @@
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -1973,4 +1973,5 @@
+  "integra-math",
+  "integra-model",
++ "integra-props",
+  "integra-surface",
+  "integra-ui",
+--- a/crates/render/Cargo.toml
++++ b/crates/render/Cargo.toml
+@@ -38,3 +38,4 @@
+ [dev-dependencies]
++integra-props.workspace = true
+ png.workspace = true
+ serde_json.workspace = true
+--- a/crates/spatial/src/slabs.rs
++++ b/crates/spatial/src/slabs.rs
+@@ -233,10 +233,10 @@
+     let (o, d) = (from.into_array(), dir.into_array());
+     let inv = d.map(|d| 1.0 / d);
+-    let irregular = (0..3).any(|a| d[a] != 0.0 && !inv[a].is_normal()) || !from.is_finite();
+-    let inv = if irregular { [f32::NAN; 3] } else { inv };
++    let irregular = (0..3).any(|a| d[a] != 0.0 && !inv[a].is_normal()) || !o.into_iter().all(f32::is_finite);
++    let inv = if irregular { [f32::NAN; 4] } else { [inv[0], inv[1], inv[2], f32::INFINITY] };
+     let parallel = (0..3).fold(0, |p, a| p | (((d[a] == 0.0) as u8) << a));
+     Ray {
+         origin: Quad([o[0], o[1], o[2], 0.0]),
+-        inv: Quad([inv[0], inv[1], inv[2], f32::INFINITY]),
++        inv: Quad(inv),
+         upper: Upper { end: high, interval: [start, end], parallel, rest: [0; 3] },
+         lower: Lower { start: low, dir },
+--- a/crates/render/src/pipelines/create.rs
++++ b/crates/render/src/pipelines/create.rs
+@@ -714,5 +714,5 @@
+         textured_main: if world {
+             Some(
+-                b.pipeline(spec(
++                b.pipeline(PipelineSpec { alpha_to_coverage: true, ..spec(
+                     "textured",
+                     &textured_layout,
+@@ -723,5 +723,5 @@
+                     back,
+                     main,
+-                ))
++                )})
+                 .await,
+             )
+--- a/crates/render/src/pipelines/layouts.rs
++++ b/crates/render/src/pipelines/layouts.rs
+@@ -172,4 +172,5 @@
+                 sampler_entry(6, wgpu::SamplerBindingType::Filtering),
+                 wgpu::BindGroupLayoutEntry { visibility: wgpu::ShaderStages::VERTEX, ..uniform_entry(7, false) },
++                texture_entry(8, float),texture_entry(9, float),texture_entry(10, float),
+             ],
+         ),
+--- a/crates/render/src/scenery.rs
++++ b/crates/render/src/scenery.rs
+@@ -176,2 +176,8 @@
+     }
+ }
++
++impl Renderer {
++    pub fn gzf_bind(&mut self,base:SurfaceMapsId,extra:SurfaceMapsId)->SurfaceMapsId {
++        self.meshes.gzf_bind(base,extra)
++    }
++}
+--- a/crates/render/src/static_mesh/upload.rs
++++ b/crates/render/src/static_mesh/upload.rs
+@@ -206,4 +206,7 @@
+                 wgpu::BindGroupEntry { binding: 5, resource: wgpu::BindingResource::TextureView(&maps.views[2]) },
+                 wgpu::BindGroupEntry { binding: 6, resource: wgpu::BindingResource::Sampler(&maps.sampler) },
++                wgpu::BindGroupEntry { binding: 8, resource: wgpu::BindingResource::TextureView(maps.views.get(3).unwrap_or(&maps.views[0])) },
++                wgpu::BindGroupEntry { binding: 9, resource: wgpu::BindingResource::TextureView(maps.views.get(4).unwrap_or(&maps.views[0])) },
++                wgpu::BindGroupEntry { binding: 10, resource: wgpu::BindingResource::TextureView(maps.views.get(5).unwrap_or(&maps.views[0])) },
+                 wgpu::BindGroupEntry { binding: 7, resource: decode.as_entire_binding() },
+             ],
+@@ -598,2 +601,11 @@
+     bytes
+ }
++
++impl StaticMeshes {
++    pub(crate) fn gzf_bind(&mut self,base:SurfaceMapsId,extra:SurfaceMapsId)->SurfaceMapsId {
++        let first = self.maps[base.0].as_ref().unwrap();
++        let mut views = first.views[..3].to_vec();
++        views.extend_from_slice(&self.maps[extra.0].as_ref().unwrap().views[..3]);
++        self.add_maps(SurfaceMaps {layout:first.layout.clone(),sampler:first.sampler.clone(),views})
++    }
++}
+--- a/crates/render/src/shaders/static_mesh/unpacked.wgsl
++++ b/crates/render/src/shaders/static_mesh/unpacked.wgsl
+@@ -21,5 +21,5 @@
+ fn textured_in(v: TexturedIn) -> MeshVertex {
+     var out = mesh_in(v);
+-    out.params.z = 0.0;
++
+     return out;
+ }
